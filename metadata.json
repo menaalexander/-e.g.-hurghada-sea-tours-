@@ -1,0 +1,6 @@
+{
+  "name": "Hurghada Tour Activities",
+  "description": "Explore and book the top tours, safaris, and scuba diving excursions in Hurghada, Egypt. Detailed reserving guidance, secure local checkouts, and mobile tickets modeled after GetYourGuide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
